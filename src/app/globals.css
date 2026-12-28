@@ -1607,10 +1607,17 @@ p {
     top: 47%;
   } */
 
-  .stylux-ai-hand {
+  /* ai hand */
+  /* .stylux-ai-hand {
     width: 82vw;
     top: 30%;
     left: -31vw;
+  } */
+
+    .stylux-ai-hand {
+    width: 82vw;
+    top: 38%;
+    left: -2vw;
   }
 
   /* .stylux-human-hand {
@@ -1618,11 +1625,16 @@ p {
     right: -25vw;
     top: 67%;
   } */
-  .stylux-human-hand {
+   /* ai hand */
+  /* .stylux-human-hand {
     width: 82vw;
-    /* top: 65%; */
     top: 54%;
     right: -33vw;
+  } */
+     .stylux-human-hand {
+    width: 82vw;
+    top: 60%;
+    right: -31vw;
   }
 }
 
@@ -1730,14 +1742,14 @@ p {
 /* Small Mobile - 320px */
 @media (max-width: 340px) {
   .stylux-ai-hand {
-    width: 78%;
+    width: 86%;
     margin-top: 0px;
-    left: -26%;
+    left: -2%;
   }
 
   .stylux-human-hand {
     width: 78%;
-    margin-top: -55px;
+    margin-top: -78px;
     right: -30%;
   }
 }
@@ -1745,14 +1757,14 @@ p {
 /* Medium Mobile - 375px */
 @media (min-width: 341px) and (max-width: 390px) {
   .stylux-ai-hand {
-    width: 78%;
+    width: 94%;
     margin-top: 0px;
-    left: -26%;
+    left: -12%;
   }
 
   .stylux-human-hand {
-    width: 78%;
-    margin-top: -65px;
+    width: 82%;
+    margin-top: -100px;
     right: -30%;
   }
 }
@@ -1760,14 +1772,14 @@ p {
 /* Large Mobile - 425px */
 @media (min-width: 391px) and (max-width: 767px) {
   .stylux-ai-hand {
-    width: 78%;
+    width: 86%;
     margin-top: 0px;
-    left: -25%;
+    left: -2%;
   }
 
   .stylux-human-hand {
     width: 78%;
-    margin-top: -72px;
+    margin-top: -100px;
     right: -30%;
   }
 }
