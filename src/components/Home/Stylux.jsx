@@ -194,7 +194,7 @@ export default function Stylux() {
       <div className="stylux-hand stylux-ai-hand">
         <img
           ref={robotRef}
-          src="/assets/images/stylux/digital-earth.png"
+          src="/assets/images/stylux/Futuristic Cyan HUD Interface.png"
           alt="Artificial intelligence robotic hand"
         />
       </div>

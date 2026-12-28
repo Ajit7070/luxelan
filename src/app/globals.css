@@ -1550,6 +1550,7 @@ p {
   left: -22vw;
   top: 43%;
 } */
+ /* robot hand */
 /* .stylux-ai-hand {
   width: 72vw;
   left: -22vw;
@@ -1558,8 +1559,8 @@ p {
 .stylux-ai-hand {
     /* width: 65vw;
     top: 26%; */
-    width: 68vw;
-    top: 26%;
+    width: 74vw;
+    top: 32%;
     left: -2vw;
 }
 /* .stylux-human-hand {
@@ -1567,6 +1568,7 @@ p {
   right: -22vw;
   top: calc(65% + clamp(35px, 7vw, 110px));
 } */
+
 
 /* .stylux-human-hand {
   width: 72vw;
