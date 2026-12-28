@@ -1550,11 +1550,17 @@ p {
   left: -22vw;
   top: 43%;
 } */
-.stylux-ai-hand {
+/* .stylux-ai-hand {
   width: 72vw;
   left: -22vw;
-  /* top: 36%; */
   top: 24%;
+} */
+.stylux-ai-hand {
+    /* width: 65vw;
+    top: 26%; */
+    width: 68vw;
+    top: 26%;
+    left: -2vw;
 }
 /* .stylux-human-hand {
   width: 72vw;
@@ -1562,11 +1568,15 @@ p {
   top: calc(65% + clamp(35px, 7vw, 110px));
 } */
 
-.stylux-human-hand {
+/* .stylux-human-hand {
   width: 72vw;
   right: -22vw;
-  /* top: calc(56% + clamp(35px, 7vw, 110px)); */
   top: calc(40% + clamp(35px, 8vw, 110px));
+} */
+ .stylux-human-hand {
+  width: 72vw;
+  right: -16vw;
+  top: calc(46% + clamp(35px, 8vw, 110px));
 }
 
 /* TABLET */

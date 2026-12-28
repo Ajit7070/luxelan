@@ -49,7 +49,7 @@ export default function Stylux() {
               ease: "none",
               duration: 1.5,
             },
-            0
+            0,
           );
 
           tl.to(
@@ -59,7 +59,7 @@ export default function Stylux() {
               ease: "none",
               duration: 1.5,
             },
-            0
+            0,
           );
 
           tl.to(
@@ -70,7 +70,7 @@ export default function Stylux() {
               ease: "power2.out",
               duration: 0.8,
             },
-            0.25
+            0.25,
           );
 
           tl.to(
@@ -81,14 +81,14 @@ export default function Stylux() {
               ease: "power2.out",
               duration: 0.6,
             },
-            0.65
+            0.65,
           );
 
           return () => {
             tl.scrollTrigger?.kill();
             tl.kill();
           };
-        }
+        },
       );
 
       // MOBILE / REDUCED MOTION: SIMPLE REVEAL
@@ -152,7 +152,7 @@ export default function Stylux() {
               scrub: 1,
             },
           });
-        }
+        },
       );
 
       // REDUCED MOTION
@@ -163,7 +163,7 @@ export default function Stylux() {
 
       return () => mm.revert();
     },
-    { scope: sectionRef }
+    { scope: sectionRef },
   );
 
   return (
@@ -194,7 +194,7 @@ export default function Stylux() {
       <div className="stylux-hand stylux-ai-hand">
         <img
           ref={robotRef}
-          src="/assets/images/stylux/robot_hand2.png"
+          src="/assets/images/stylux/digital-earth.png"
           alt="Artificial intelligence robotic hand"
         />
       </div>
