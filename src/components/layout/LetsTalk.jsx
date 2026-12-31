@@ -37,7 +37,7 @@ export default function LetsTalk() {
             x: "-75vw",
             ease: "none",
           },
-          0
+          0,
         )
         .to(
           rightText,
@@ -45,7 +45,7 @@ export default function LetsTalk() {
             x: "75vw",
             ease: "none",
           },
-          0
+          0,
         )
         .to(
           content,
@@ -54,7 +54,7 @@ export default function LetsTalk() {
             opacity: 1,
             ease: "none",
           },
-          0.2
+          0.2,
         );
     }, sectionRef);
 
@@ -70,16 +70,17 @@ export default function LetsTalk() {
       </div>
 
       <div className="lets-talk-content">
-        <p className="lets-talk-eyebrow">HAVE A PROJECT IN MIND?</p>
+        <p className="lets-talk-eyebrow">HAVE A SPACE TO REIMAGINE?</p>
 
         <h2>
-          Ready to start your <span>project?</span>
+          Let's create something <span>extraordinary.</span>
         </h2>
 
         <p className="lets-talk-description">
-          Let&apos;s bring your vision to life.
+          Share your vision with us.
           <br />
-          From the first sketch to the final detail.
+          Together, let's shape a home that reflects your lifestyle, aspirations
+          and individuality.
         </p>
 
         <a href="/contact" className="lets-talk-button">

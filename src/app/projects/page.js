@@ -30,7 +30,7 @@ export default function ProjectsPage() {
           </h1>
 
           <a href="#portfolio-gallery" className="process-banner-link">
-            EXPLORE OUR COLLECTION <span>↓</span>
+            EXPLORE OUR PROJECTS<span>↓</span>
           </a>
         </div>
       </section>

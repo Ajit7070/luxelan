@@ -18,7 +18,7 @@ export default function Hero() {
         ease: "power3.out",
       });
     },
-    { scope: mainRef }
+    { scope: mainRef },
   );
 
   return (
@@ -43,15 +43,15 @@ export default function Hero() {
 
         <div className="hero-content">
           <div className="hero-copy">
-            <span className="hero-eyebrow">THE WORLD OF LUXELAN</span>
+            <span className="hero-eyebrow">BEYOND THE ORDINARY</span>
 
-            <h1>THE ART OF LIVING</h1>
+            <h1>A NEW PERSPECTIVE ON LUXURY LIVING</h1>
 
-            <p>Spaces. Stories. Experiences.</p>
+            <p>DESIGN. DETAIL. DISTINCTION.</p>
           </div>
 
           <div className="hero-scroll">
-            <span>SCROLL TO EXPLORE</span>
+            <span>Enter the Luxélan world</span>
             <span className="scroll-line"></span>
           </div>
         </div>

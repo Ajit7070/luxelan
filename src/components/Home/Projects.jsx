@@ -69,7 +69,7 @@ export default function Projects() {
 
               const distance = Math.min(
                 Math.abs(center - focusPoint) / (window.innerWidth * 0.85),
-                1
+                1,
               );
 
               const focus = 1 - distance;
@@ -102,12 +102,12 @@ export default function Projects() {
           });
 
           return () => horizontalTween.scrollTrigger?.kill();
-        }
+        },
       );
 
       return () => mm.revert();
     },
-    { scope: sectionRef }
+    { scope: sectionRef },
   );
 
   return (
@@ -139,7 +139,8 @@ export default function Projects() {
       </div>
 
       <div className="projects-heading">
-        <h2>OUR PROJECTS</h2>
+        {/* <h2>OUR PROJECTS</h2> */}
+        <h2>A CURATED VIEW OF OUR WORK.</h2>
       </div>
 
       <div className="projects-stage">
@@ -167,14 +168,19 @@ export default function Projects() {
           <div className="projects-cta">
             <span className="cta-eyebrow">BEYOND THE ORDINARY</span>
 
-            <h2>
+            {/* <h2>
               More
               <br />
               Projects.
+            </h2> */}
+            <h2>
+              Discover
+              <br />
+              more spaces.
             </h2>
 
             <a href="#contact" className="projects-cta-link">
-              DIVE IN <span>↗</span>
+              EXPLORE THE COLLECTION <span>↗</span>
             </a>
           </div>
         </div>

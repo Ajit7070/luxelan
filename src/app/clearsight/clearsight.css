@@ -1,0 +1,2252 @@
+/* =========================================
+   CLEARSIGHT PAGE
+========================================= */
+
+.clearsight-page {
+  position: relative;
+  width: 100%;
+  background: #080808;
+  color: #fff;
+  font-family: var(--font-body);
+}
+
+/* =========================================
+   CLEARSIGHT HERO
+========================================= */
+
+.clearsight-hero {
+  position: relative;
+  width: 100%;
+  height: 88vh;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  overflow: hidden;
+  background: #080808;
+}
+
+/* BACKGROUND VIDEO */
+
+.clearsight-hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: grayscale(100%);
+}
+
+/* DARK OVERLAY */
+
+.clearsight-hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: rgba(0, 0, 0, 0.48);
+}
+
+/* HERO CONTENT */
+
+.clearsight-hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: 0 10%;
+  text-align: left;
+}
+
+/* MAIN HEADING */
+
+.clearsight-hero-content h1 {
+  margin: 0;
+  color: #fff;
+  font-family: var(--font-heading);
+  font-size: clamp(65px, 8.5vw, 130px);
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: -2px;
+  text-align: left;
+}
+
+/* HERO BUTTON */
+
+.clearsight-hero-button {
+  position: relative;
+  width: 235px;
+  margin-top: 65px;
+  padding: 0 0 17px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--lux-gold);
+  color: var(--lux-light-gold);
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  text-decoration: none;
+  transition: color 0.35s ease;
+}
+
+.clearsight-button-arrow {
+  font-size: 20px;
+  line-height: 1;
+  transition: transform 0.35s ease;
+}
+
+.clearsight-hero-button:hover {
+  color: #fff;
+}
+
+.clearsight-hero-button:hover .clearsight-button-arrow {
+  transform: translateY(5px);
+}
+
+/* SAME BUTTON STYLING AS ABOUT US */
+
+.clearsight-hero-content .process-banner-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 30px;
+  margin-top: 35px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #d1864c;
+  color: #fbd1a6;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-decoration: none;
+  transition: gap 0.3s ease, color 0.3s ease;
+}
+
+.clearsight-hero-content .process-banner-link:hover {
+  gap: 42px;
+  color: #fff;
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+  .clearsight-hero {
+    height: 75vh;
+    min-height: 500px;
+  }
+
+  .clearsight-hero-content {
+    padding: 0 7%;
+  }
+
+  .clearsight-hero-content h1 {
+    font-size: clamp(48px, 11vw, 75px);
+    line-height: 1.08;
+    letter-spacing: -1px;
+  }
+
+  .clearsight-hero-button {
+    width: 210px;
+    margin-top: 40px;
+    font-size: 10px;
+  }
+}
+
+
+/* =========================================
+   CLEARSIGHT - BRAND STATEMENT SECTION
+========================================= */
+
+.clearsight-statement-section {
+  position: relative;
+  width: 100%;
+  min-height: 500px;
+  padding: 100px 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #ffe0c0;
+  color: #111;
+  overflow: hidden;
+}
+
+.clearsight-statement-inner {
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.clearsight-statement-heading {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(38px, 4.1vw, 64px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+  color: #111;
+}
+
+/* TABLET */
+
+@media (max-width: 991px) {
+  .clearsight-statement-section {
+    min-height: 420px;
+    padding: 85px 35px;
+  }
+
+  .clearsight-statement-heading {
+    font-size: clamp(36px, 5.5vw, 52px);
+    letter-spacing: -1px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 767px) {
+  .clearsight-statement-section {
+    min-height: 350px;
+    padding: 75px 22px;
+  }
+
+  .clearsight-statement-heading {
+    font-size: clamp(29px, 7vw, 40px);
+    line-height: 1.25;
+    letter-spacing: -0.5px;
+  }
+}
+
+@media (max-width: 380px) {
+  .clearsight-statement-section {
+    min-height: 320px;
+    padding: 65px 18px;
+  }
+
+  .clearsight-statement-heading {
+    font-size: 27px;
+  }
+}
+
+
+
+/* =========================================
+   CLEARSIGHT - THE INSIGHT SECTION
+========================================= */
+
+.clearsight-insight-section {
+  position: relative;
+  width: 100%;
+  min-height: 620px;
+  padding: 125px 8% 135px;
+
+  background: #080808;
+  color: #fff;
+  overflow: hidden;
+  isolation: isolate;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* SUBTLE GRID BACKGROUND */
+
+.clearsight-insight-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+
+  background-size: 90px 90px;
+}
+
+/* CONTENT WRAPPER */
+
+.clearsight-insight-content {
+  position: relative;
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* EYEBROW */
+
+.clearsight-insight-eyebrow {
+  display: block;
+  margin-bottom: 38px;
+
+  color: var(--lux-gold);
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+/* MAIN HEADING */
+
+.clearsight-insight-heading {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto 38px;
+
+  color: #fff;
+  font-family: var(--font-heading);
+  font-size: clamp(30px, 4vw, 58px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+  text-align: center;
+}
+
+/* KEEP HEADING IN TWO LINES */
+
+.clearsight-insight-heading .insight-line {
+  display: block;
+  white-space: nowrap;
+}
+
+/* COPPER HIGHLIGHT */
+
+.clearsight-insight-heading .insight-line span {
+  color: var(--lux-gold);
+}
+
+/* BODY CONTENT */
+
+.clearsight-insight-body {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.clearsight-insight-body p {
+  margin: 0 0 22px;
+
+  color: rgba(255, 255, 255, 0.72);
+  font-family: var(--font-body);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.8;
+  letter-spacing: 0.1px;
+  text-align: center;
+}
+
+/* INTRO PARAGRAPH */
+
+.clearsight-insight-body .clearsight-insight-intro {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* CLOSING PARAGRAPH */
+
+.clearsight-insight-body .clearsight-insight-closing {
+  margin-top: 30px;
+  margin-bottom: 0;
+
+  color: #fff;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 991px) {
+
+  .clearsight-insight-section {
+    min-height: auto;
+    padding: 100px 7%;
+  }
+
+  .clearsight-insight-section::before {
+    background-size: 70px 70px;
+  }
+
+  .clearsight-insight-heading {
+    font-size: clamp(30px, 4.5vw, 44px);
+    letter-spacing: -1px;
+  }
+
+  .clearsight-insight-heading .insight-line {
+    white-space: normal;
+  }
+
+  .clearsight-insight-body p {
+    font-size: 16px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+
+  .clearsight-insight-section {
+    padding: 80px 7%;
+  }
+
+  .clearsight-insight-section::before {
+    background-size: 55px 55px;
+  }
+
+  .clearsight-insight-eyebrow {
+    margin-bottom: 28px;
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .clearsight-insight-heading {
+    margin-bottom: 28px;
+    font-size: clamp(27px, 6.5vw, 38px);
+    line-height: 1.25;
+    letter-spacing: -0.6px;
+  }
+
+  .clearsight-insight-heading .insight-line {
+    white-space: normal;
+  }
+
+  .clearsight-insight-body p {
+    margin-bottom: 18px;
+    font-size: 14px;
+    line-height: 1.75;
+  }
+
+  .clearsight-insight-body .clearsight-insight-closing {
+    margin-top: 25px;
+    font-size: 15px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+  .clearsight-insight-section {
+    padding: 70px 18px;
+  }
+
+  .clearsight-insight-heading {
+    font-size: 26px;
+  }
+}
+
+
+
+/* =========================================
+   CLEARSIGHT - NUMBERS BEHIND THE DECISION
+========================================= */
+
+.clearsight-numbers-section {
+  position: relative;
+  width: 100%;
+  min-height: 620px;
+  padding: 110px 7%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #080808;
+  color: #fff;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* =========================================
+   SQUARE GRID BACKGROUND
+========================================= */
+
+.clearsight-numbers-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+
+  background-image:
+    linear-gradient(rgba(255,255,255,0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.045) 1px, transparent 1px);
+
+  background-size: 90px 90px;
+}
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.clearsight-numbers-inner {
+  position: relative;
+  width: 100%;
+  max-width: 1150px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 100px;
+  row-gap: 0;
+
+  align-items: start;
+  justify-content: center;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.clearsight-numbers-eyebrow {
+  display: block;
+  grid-column: 1 / -1;
+
+  width: 100%;
+  margin: 0 0 75px;
+
+  color: var(--lux-gold);
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+/* =========================================
+   STATISTIC ITEMS
+========================================= */
+
+.clearsight-stat-item {
+  position: relative;
+  width: 100%;
+  margin: 0;
+  padding: 0 15px 35px;
+
+  text-align: center;
+
+  border-bottom: 1px solid rgba(255,255,255,0.22);
+}
+
+/* =========================================
+   RUNNING NUMBERS
+========================================= */
+
+.clearsight-stat-number {
+  margin: 0 0 25px;
+
+  color: var(--lux-gold);
+  font-family: var(--font-heading);
+  font-size: clamp(58px, 6vw, 82px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -2px;
+  text-align: center;
+}
+
+/* =========================================
+   STATISTIC TITLE
+========================================= */
+
+.clearsight-stat-item h3 {
+  margin: 0 0 18px;
+
+  color: #fff;
+  font-family: var(--font-body);
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+}
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.clearsight-stat-item p {
+  max-width: 460px;
+  margin: 0 auto 20px;
+
+  color: rgba(255,255,255,0.75);
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.8;
+  letter-spacing: 0.1px;
+  text-align: center;
+}
+
+/* =========================================
+   SOURCE
+========================================= */
+
+.clearsight-stat-source {
+  display: block;
+
+  color: rgba(255,255,255,0.45);
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: 0.3px;
+  text-align: center;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 991px) {
+
+  .clearsight-numbers-section {
+    min-height: auto;
+    padding: 100px 6%;
+  }
+
+  .clearsight-numbers-section::before {
+    background-size: 70px 70px;
+  }
+
+  .clearsight-numbers-inner {
+    max-width: 850px;
+    column-gap: 45px;
+  }
+
+  .clearsight-numbers-eyebrow {
+    margin-bottom: 60px;
+  }
+
+  .clearsight-stat-number {
+    font-size: clamp(48px, 7vw, 68px);
+  }
+
+  .clearsight-stat-item h3 {
+    font-size: 17px;
+  }
+
+  .clearsight-stat-item p {
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+
+  .clearsight-numbers-section {
+    padding: 80px 7%;
+  }
+
+  .clearsight-numbers-section::before {
+    background-size: 55px 55px;
+  }
+
+  .clearsight-numbers-inner {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    row-gap: 45px;
+  }
+
+  .clearsight-numbers-eyebrow {
+    margin-bottom: 15px;
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .clearsight-stat-item {
+    padding: 0 5px 30px;
+  }
+
+  .clearsight-stat-number {
+    margin-bottom: 18px;
+    font-size: clamp(52px, 12vw, 68px);
+    letter-spacing: -1px;
+  }
+
+  .clearsight-stat-item h3 {
+    margin-bottom: 13px;
+    font-size: 17px;
+  }
+
+  .clearsight-stat-item p {
+    font-size: 14px;
+    line-height: 1.75;
+  }
+
+  .clearsight-stat-source {
+    font-size: 11px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+  .clearsight-numbers-section {
+    padding: 70px 18px;
+  }
+
+  .clearsight-stat-number {
+    font-size: 48px;
+  }
+}
+
+
+
+
+/* =========================================
+   CLEARSIGHT - QUESTIONS & ANSWERS
+   PINNED HORIZONTAL SCROLLER
+========================================= */
+
+.clearsight-questions-section {
+  position: relative;
+  z-index: 5;
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  min-height: 650px;
+  margin: 0;
+  padding: 0;
+
+  overflow: hidden;
+  isolation: isolate;
+
+  background: #080808;
+  color: #fff;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   GRID BACKGROUND
+========================================= */
+
+.clearsight-questions-grid {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+
+  background-size: 90px 90px;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.clearsight-questions-heading {
+  position: absolute;
+  z-index: 5;
+  top: 8%;
+  left: 0;
+
+  width: 100%;
+  padding: 0 20px;
+
+  text-align: center;
+  pointer-events: none;
+  box-sizing: border-box;
+}
+
+.clearsight-questions-heading > span {
+  display: block;
+  margin-bottom: 15px;
+
+  color: rgba(255, 255, 255, 0.5);
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.clearsight-questions-heading h2 {
+  margin: 0;
+
+  color: #fff;
+  font-family: var(--font-heading);
+  font-size: clamp(30px, 3.8vw, 48px);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -1px;
+}
+
+.clearsight-questions-heading h2 em {
+  color: var(--lux-gold);
+  font-style: normal;
+}
+
+/* =========================================
+   HORIZONTAL TRACK
+========================================= */
+
+.clearsight-questions-track {
+  position: relative;
+  z-index: 1;
+
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: stretch;
+
+  width: max-content;
+  height: 100%;
+
+  will-change: transform;
+}
+
+/* =========================================
+   INDIVIDUAL SLIDE
+========================================= */
+
+.clearsight-question-slide {
+  position: relative;
+
+  flex: 0 0 100vw;
+  width: 100vw;
+  height: 100%;
+  min-height: 650px;
+
+  display: grid;
+
+  /* Two properly separated columns */
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+
+  align-items: center;
+
+  /* Clear space between question and answer */
+  column-gap: clamp(50px, 6vw, 90px);
+
+  /* Space for heading at the top */
+  padding: 150px 3% 75px;
+
+  box-sizing: border-box;
+}
+
+/* =========================================
+   LEFT SIDE - QUESTION
+========================================= */
+
+.clearsight-question-content {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  max-width: 650px;
+  min-width: 0;
+
+  justify-self: start;
+}
+
+.clearsight-question-label {
+  display: block;
+  margin-bottom: 30px;
+
+  color: var(--lux-gold);
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+/* Soft copper glow behind the question */
+.clearsight-question-content::before {
+  content: "";
+  position: absolute;
+
+  width: 580px;
+  height: 480px;
+
+  top: 50%;
+  left: 35%;
+
+  transform: translate(-50%, -50%);
+
+  z-index: -1;
+  pointer-events: none;
+
+  background: radial-gradient(
+    ellipse at center,
+    rgba(209, 134, 76, 0.24) 0%,
+    rgba(209, 134, 76, 0.15) 25%,
+    rgba(209, 134, 76, 0.07) 48%,
+    rgba(209, 134, 76, 0.025) 65%,
+    transparent 78%
+  );
+
+  filter: blur(35px);
+
+  animation: questionGoldenGlow 7s ease-in-out infinite alternate;
+}
+
+@keyframes questionGoldenGlow {
+  0% {
+    opacity: 0.65;
+    transform: translate(-53%, -50%) scale(0.92);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translate(-43%, -50%) scale(1.08);
+  }
+}
+
+.clearsight-question-content h3 {
+  width: 100%;
+  max-width: 650px;
+  margin: 0;
+
+  color: #fff;
+  font-family: var(--font-heading);
+  font-size: clamp(44px, 4.2vw, 68px);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+
+  white-space: normal;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+.clearsight-question-line {
+  display: block;
+
+  width: 85px;
+  height: 1px;
+
+  margin-top: 42px;
+
+  background: var(--lux-gold);
+}
+
+/* =========================================
+   RIGHT SIDE - ANSWER
+========================================= */
+
+.clearsight-answer-content {
+  position: relative;
+
+  width: 100%;
+  max-width: 470px;
+  min-width: 0;
+
+  justify-self: start;
+}
+
+.clearsight-answer-label {
+  display: block;
+  margin-bottom: 30px;
+
+  color: rgba(255, 255, 255, 0.48);
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 2.5px;
+  line-height: 1.6;
+  text-transform: uppercase;
+}
+
+.clearsight-answer-content p {
+  width: 100%;
+  max-width: 470px;
+  margin: 0;
+
+  color: rgba(255, 255, 255, 0.78);
+  font-family: var(--font-body);
+  font-size: clamp(21px, 1.8vw, 27px);
+  font-weight: 400;
+  line-height: 1.75;
+  letter-spacing: 0.1px;
+}
+
+/* =========================================
+   SLIDE NUMBER
+========================================= */
+
+.clearsight-question-number {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  margin-top: 55px;
+
+  color: rgba(255, 255, 255, 0.48);
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 2px;
+}
+
+.clearsight-question-number-line {
+  display: block;
+
+  width: 65px;
+  height: 1px;
+
+  background: var(--lux-gold);
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (min-width: 768px) and (max-width: 1100px) {
+
+  .clearsight-questions-heading {
+    top: 9%;
+  }
+
+  .clearsight-questions-heading h2 {
+    font-size: clamp(30px, 4.5vw, 42px);
+  }
+
+  .clearsight-question-slide {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+
+    column-gap: 55px;
+
+    padding: 145px 3% 65px;
+  }
+
+  .clearsight-question-content h3 {
+    font-size: clamp(38px, 4.5vw, 52px);
+    letter-spacing: -1px;
+  }
+
+  .clearsight-question-label {
+    margin-bottom: 22px;
+  }
+
+  .clearsight-answer-content p {
+    font-size: clamp(18px, 2vw, 22px);
+    line-height: 1.7;
+  }
+
+  .clearsight-answer-label {
+    margin-bottom: 22px;
+  }
+
+  .clearsight-question-number {
+    margin-top: 40px;
+  }
+}
+
+/* =========================================
+   MOBILE - VERTICAL LAYOUT
+========================================= */
+
+@media (max-width: 767px) {
+
+  .clearsight-questions-section {
+    width: 100%;
+    height: auto;
+    min-height: auto;
+
+    padding: 85px 7% 60px;
+
+    overflow: hidden;
+  }
+
+  .clearsight-questions-grid {
+    background-size: 55px 55px;
+  }
+
+  .clearsight-questions-heading {
+    position: relative;
+    top: auto;
+    left: auto;
+
+    width: 100%;
+
+    margin-bottom: 55px;
+    padding: 0;
+
+    text-align: center;
+  }
+
+  .clearsight-questions-heading > span {
+    margin-bottom: 12px;
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .clearsight-questions-heading h2 {
+    font-size: clamp(27px, 7vw, 38px);
+    line-height: 1.2;
+  }
+
+  .clearsight-questions-track {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+
+    width: 100%;
+    height: auto;
+
+    transform: none !important;
+  }
+
+  .clearsight-question-slide {
+    flex: none;
+
+    width: 100%;
+    height: auto;
+    min-height: auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: 30px;
+
+    padding: 35px 0;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  .clearsight-question-slide:first-child {
+    padding-top: 0;
+  }
+
+  .clearsight-question-content,
+  .clearsight-answer-content {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .clearsight-question-label {
+    margin-bottom: 18px;
+    font-size: 9px;
+  }
+  .clearsight-question-content::before {
+    width: 320px;
+    height: 300px;
+    left: 35%;
+    filter: blur(30px);
+    opacity: 0.7;
+  }
+
+  .clearsight-question-content h3 {
+    max-width: 100%;
+    font-size: clamp(34px, 9vw, 46px);
+    line-height: 1.15;
+    letter-spacing: -0.8px;
+  }
+
+  .clearsight-question-line {
+    width: 60px;
+    margin-top: 22px;
+  }
+
+  .clearsight-answer-label {
+    margin-bottom: 15px;
+    font-size: 9px;
+  }
+
+  .clearsight-answer-content p {
+    max-width: 100%;
+    font-size: 17px;
+    line-height: 1.7;
+  }
+
+  .clearsight-question-number {
+    margin-top: 25px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+  .clearsight-questions-section {
+    padding: 75px 18px 50px;
+  }
+
+  .clearsight-questions-heading h2 {
+    font-size: 26px;
+  }
+
+  .clearsight-question-content h3 {
+    font-size: 33px;
+  }
+
+  .clearsight-answer-content p {
+    font-size: 15px;
+  }
+}
+
+
+
+/* =========================================
+   CLEARSIGHT - THE PROCESS
+========================================= */
+
+.clearsight-process-section {
+  position: relative;
+  width: 100%;
+  min-height: 850px;
+  padding: 130px 7% 100px;
+
+  overflow: hidden;
+  isolation: isolate;
+
+  background: #080808;
+  color: #fff;
+}
+
+/* GRID */
+
+.clearsight-process-grid {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+
+  background-image:
+    linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px);
+
+  background-size: 90px 90px;
+}
+
+/* AMBIENT GLOW */
+
+.clearsight-process-glow {
+  position: absolute;
+  z-index: -1;
+  top: 20%;
+  left: 50%;
+
+  width: 850px;
+  height: 500px;
+
+  transform: translateX(-50%);
+
+  background: radial-gradient(
+    ellipse,
+    rgba(209,134,76,0.105) 0%,
+    rgba(209,134,76,0.045) 38%,
+    transparent 72%
+  );
+
+  filter: blur(55px);
+  pointer-events: none;
+}
+
+/* HEADING */
+
+.clearsight-process-heading {
+  position: relative;
+  width: 100%;
+  max-width: 1050px;
+  /* margin: 0 auto 105px; */
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.clearsight-process-eyebrow {
+  display: block;
+  margin-bottom: 25px;
+
+  color: var(--lux-gold);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 3px;
+}
+
+.clearsight-process-heading h2 {
+  margin: 0;
+
+  color: #fff;
+  font-family: var(--font-heading);
+  font-size: clamp(38px, 4.5vw, 64px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+}
+
+.clearsight-process-heading h2 em {
+  color: var(--lux-gold);
+  font-style: normal;
+}
+
+.clearsight-process-heading p {
+  margin: 25px 0 0;
+
+  color: rgba(255,255,255,0.65);
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* FOUR STEP LAYOUT */
+
+.clearsight-process-steps {
+  position: relative;
+  width: 100%;
+  max-width: 1350px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: 35px;
+}
+
+/* CONNECTING LINE */
+
+.clearsight-process-track {
+  position: absolute;
+  top: 39px;
+  left: 0;
+  right: 0;
+
+  height: 1px;
+
+  background: rgba(255,255,255,0.16);
+}
+
+.clearsight-process-progress {
+  display: block;
+  width: 100%;
+  height: 100%;
+
+  background: linear-gradient(
+    90deg,
+    rgba(209,134,76,0.25),
+    var(--lux-gold),
+    rgba(209,134,76,0.25)
+  );
+
+  transform-origin: left center;
+}
+
+/* PROCESS ITEM */
+
+.clearsight-process-step {
+  position: relative;
+  min-width: 0;
+  padding-top: 0;
+
+  transition: transform 0.5s ease;
+}
+
+.clearsight-process-step-top {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  align-items: center;
+  justify-content: left;
+
+  margin-bottom: 48px;
+}
+
+/* ICON */
+
+.clearsight-process-icon {
+  width: 80px;
+  height: 80px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: rgba(255,255,255,0.65);
+
+  background: #101010;
+  border: 1px solid rgba(255,255,255,0.17);
+  border-radius: 50%;
+
+  transition:
+    color 0.45s ease,
+    border-color 0.45s ease,
+    background 0.45s ease,
+    box-shadow 0.45s ease,
+    transform 0.45s ease;
+}
+
+.clearsight-process-icon svg {
+  width: 39px;
+  height: 39px;
+}
+
+/* STAGE LABEL */
+
+.clearsight-process-stage {
+  display: block;
+  margin-bottom: 15px;
+
+  color: var(--lux-gold);
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 2px;
+}
+
+/* TITLE */
+
+.clearsight-process-step h3 {
+  margin: 0 0 18px;
+
+  color: #fff;
+  font-family: var(--font-heading);
+  font-size: clamp(24px, 2.3vw, 32px);
+  font-weight: 400;
+  letter-spacing: -0.5px;
+
+  transition: color 0.4s ease;
+}
+
+/* DESCRIPTION */
+
+.clearsight-process-step p {
+  max-width: 280px;
+  margin: 0;
+
+  color: rgba(255,255,255,0.6);
+  font-size: 14px;
+  line-height: 1.85;
+
+  transition: color 0.4s ease;
+}
+
+/* BOTTOM ACCENT */
+
+.clearsight-process-bottom-line {
+  display: block;
+
+  width: 35px;
+  height: 1px;
+  margin-top: 30px;
+
+  background: rgba(209,134,76,0.55);
+
+  transition: width 0.45s ease;
+}
+
+/* INTERACTION */
+
+.clearsight-process-step:hover {
+  transform: translateY(-7px);
+}
+
+.clearsight-process-step:hover .clearsight-process-icon {
+  color: var(--lux-light-gold);
+  border-color: var(--lux-gold);
+  background: rgba(209,134,76,0.1);
+
+  box-shadow:
+    0 0 25px rgba(209,134,76,0.12),
+    0 0 65px rgba(209,134,76,0.08);
+
+  transform: scale(1.06);
+}
+
+.clearsight-process-step:hover,
+.clearsight-process-step:hover h3 {
+  color: var(--lux-light-gold);
+}
+
+.clearsight-process-step:hover p {
+  color: rgba(255,255,255,0.9);
+}
+
+.clearsight-process-step:hover .clearsight-process-bottom-line {
+  width: 85px;
+}
+
+/* CLOSING STATEMENT */
+
+.clearsight-process-footer {
+  width: 100%;
+  max-width: 1050px;
+  margin: 110px auto 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}
+
+.clearsight-process-footer > span {
+  flex: 1;
+  height: 1px;
+  background: rgba(255,255,255,0.15);
+}
+
+.clearsight-process-footer p {
+  margin: 0;
+
+  color: rgba(255,255,255,0.5);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  text-align: center;
+}
+
+.clearsight-process-footer strong {
+  color: var(--lux-light-gold);
+  font-weight: 500;
+}
+
+/* TABLET */
+
+@media (max-width: 991px) {
+  .clearsight-process-section {
+    padding: 110px 6% 85px;
+  }
+
+  .clearsight-process-heading {
+    margin-bottom: 80px;
+  }
+
+  .clearsight-process-steps {
+    column-gap: 20px;
+  }
+
+  .clearsight-process-icon {
+    width: 65px;
+    height: 65px;
+  }
+
+  .clearsight-process-icon svg {
+    width: 32px;
+    height: 32px;
+  }
+
+  .clearsight-process-step h3 {
+    font-size: 24px;
+  }
+
+  .clearsight-process-step p {
+    font-size: 13px;
+  }
+
+  .clearsight-process-track {
+    top: 32px;
+  }
+
+  .clearsight-process-footer {
+    margin-top: 85px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 767px) {
+  .clearsight-process-section {
+    min-height: auto;
+    padding: 85px 7% 75px;
+  }
+
+  .clearsight-process-grid {
+    background-size: 55px 55px;
+  }
+
+  .clearsight-process-heading {
+    margin-bottom: 65px;
+  }
+
+  .clearsight-process-eyebrow {
+    margin-bottom: 20px;
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .clearsight-process-heading h2 {
+    font-size: clamp(29px, 7vw, 40px);
+    line-height: 1.25;
+    letter-spacing: -0.7px;
+  }
+
+  .clearsight-process-heading p {
+    margin-top: 18px;
+    font-size: 14px;
+  }
+
+  .clearsight-process-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    padding-left: 0;
+  }
+
+  /* Vertical connecting line */
+
+  .clearsight-process-track {
+    top: 35px;
+    bottom: 55px;
+    left: 34px;
+    right: auto;
+
+    width: 1px;
+    height: auto;
+  }
+
+  .clearsight-process-progress {
+    width: 100%;
+    height: 100%;
+    transform-origin: top center;
+  }
+
+  .clearsight-process-step {
+    display: grid;
+    grid-template-columns: 70px minmax(0, 1fr);
+    column-gap: 18px;
+
+    padding-bottom: 48px;
+  }
+
+  .clearsight-process-step-top {
+    grid-column: 1;
+    grid-row: 1 / span 4;
+
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+
+    margin: 0;
+  }
+
+  .clearsight-process-icon {
+    order: 1;
+
+    width: 68px;
+    height: 68px;
+
+    background: #101010;
+  }
+
+  .clearsight-process-icon svg {
+    width: 32px;
+    height: 32px;
+  }
+
+  .clearsight-process-stage {
+    grid-column: 2;
+    margin: 5px 0 10px;
+    font-size: 9px;
+  }
+
+  .clearsight-process-step h3 {
+    grid-column: 2;
+    margin-bottom: 12px;
+    font-size: 27px;
+  }
+
+  .clearsight-process-step p {
+    grid-column: 2;
+    max-width: 100%;
+    font-size: 14px;
+    line-height: 1.75;
+  }
+
+  .clearsight-process-bottom-line {
+    grid-column: 2;
+    margin-top: 20px;
+  }
+
+  .clearsight-process-footer {
+    margin-top: 35px;
+    gap: 12px;
+  }
+
+  .clearsight-process-footer p {
+    max-width: 260px;
+    font-size: 8px;
+    line-height: 1.8;
+    letter-spacing: 1px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+  .clearsight-process-section {
+    padding: 75px 18px 65px;
+  }
+
+  .clearsight-process-step {
+    grid-template-columns: 62px minmax(0, 1fr);
+    column-gap: 13px;
+  }
+
+  .clearsight-process-track {
+    left: 30px;
+  }
+
+  .clearsight-process-icon {
+    width: 60px;
+    height: 60px;
+  }
+
+  .clearsight-process-step h3 {
+    font-size: 24px;
+  }
+
+  .clearsight-process-step p {
+    font-size: 13px;
+  }
+}
+
+
+
+/* =========================================
+   CLEARSIGHT - WHO IS CLEARSIGHT FOR?
+   PINNED HORIZONTAL IMAGE SCROLLER
+========================================= */
+
+.clearsight-audience-section {
+  position: relative;
+  z-index: 6;
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  min-height: 680px;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  isolation: isolate;
+  background: #080808;
+  color: #fff;
+  box-sizing: border-box;
+}
+
+/* GRID BACKGROUND */
+
+.clearsight-audience-grid {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+
+  background-image:
+    linear-gradient(rgba(255,255,255,0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.045) 1px, transparent 1px);
+
+  background-size: 90px 90px;
+}
+
+/* AMBIENT COPPER GLOW */
+
+.clearsight-audience-glow {
+  position: absolute;
+  z-index: -1;
+  top: 40%;
+  left: 25%;
+  width: 750px;
+  height: 550px;
+  transform: translate(-50%, -50%);
+
+  background: radial-gradient(
+    ellipse at center,
+    rgba(209,134,76,0.13) 0%,
+    rgba(209,134,76,0.065) 35%,
+    rgba(209,134,76,0.02) 60%,
+    transparent 75%
+  );
+
+  filter: blur(55px);
+  pointer-events: none;
+}
+
+/* SECTION HEADING */
+
+.clearsight-audience-heading {
+  position: absolute;
+  z-index: 5;
+  top: 5.5%;
+  left: 0;
+  width: 100%;
+  padding: 0 30px;
+  text-align: center;
+  pointer-events: none;
+  box-sizing: border-box;
+}
+
+.clearsight-audience-heading > span {
+  display: block;
+  margin-bottom: 12px;
+  color: rgba(255,255,255,0.5);
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 3px;
+}
+
+.clearsight-audience-heading h2 {
+  margin: 0;
+  color: #fff;
+  font-family: var(--font-heading);
+  font-size: clamp(34px, 3.5vw, 46px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -1px;
+}
+
+.clearsight-audience-heading h2 em {
+  color: var(--lux-gold);
+  font-style: normal;
+}
+
+.clearsight-audience-heading p {
+  margin: 12px 0 0;
+  color: rgba(255,255,255,0.65);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* HORIZONTAL TRACK */
+
+.clearsight-audience-track {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  width: max-content;
+  height: 100%;
+  will-change: transform;
+}
+
+/* =========================================
+   INDIVIDUAL SLIDE
+========================================= */
+
+.clearsight-audience-slide {
+  position: relative;
+  flex: 0 0 100vw;
+  width: 100vw;
+  height: 100%;
+  min-height: 680px;
+
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+
+  column-gap: clamp(45px, 5vw, 75px);
+
+  /* Balanced horizontal and vertical spacing */
+  /* padding: 155px 4% 65px; */
+  padding: 205px 4% 65px;
+
+  box-sizing: border-box;
+}
+
+/* =========================================
+   LEFT IMAGE AREA
+========================================= */
+
+.clearsight-audience-image-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  min-width: 0;
+  justify-self: end;
+}
+
+.clearsight-audience-image {
+  position: relative;
+  width: 100%;
+  height: clamp(330px, 34vw, 450px);
+  overflow: hidden;
+  background: #151515;
+}
+
+.clearsight-audience-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    180deg,
+    rgba(0,0,0,0.02) 45%,
+    rgba(0,0,0,0.35) 100%
+  );
+
+  pointer-events: none;
+}
+
+.clearsight-audience-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  transition:
+    transform 1.2s cubic-bezier(0.2, 0.65, 0.3, 1),
+    filter 0.8s ease;
+
+  filter: saturate(0.85);
+}
+
+.clearsight-audience-slide:hover
+.clearsight-audience-image img {
+  transform: scale(1.045);
+  filter: saturate(1);
+}
+
+/* IMAGE CAPTION */
+
+.clearsight-audience-image-caption {
+  display: block;
+  margin-top: 17px;
+  color: rgba(255,255,255,0.48);
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 2px;
+}
+
+/* IMAGE ACCENT */
+
+.clearsight-audience-image-accent {
+  position: absolute;
+  top: -12px;
+  right: -12px;
+  width: 65px;
+  height: 65px;
+  border-top: 1px solid var(--lux-gold);
+  border-right: 1px solid var(--lux-gold);
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+/* =========================================
+   RIGHT CONTENT AREA
+========================================= */
+
+.clearsight-audience-content {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  max-width: 500px;
+  min-width: 0;
+  justify-self: start;
+}
+
+/* GOLDEN GLOW */
+
+.clearsight-audience-content::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 50%;
+  left: 40%;
+  width: 550px;
+  height: 450px;
+  transform: translate(-50%, -50%);
+
+  background: radial-gradient(
+    ellipse at center,
+    rgba(209,134,76,0.19) 0%,
+    rgba(209,134,76,0.1) 30%,
+    rgba(209,134,76,0.04) 55%,
+    transparent 75%
+  );
+
+  filter: blur(45px);
+  pointer-events: none;
+  animation: clearsightAudienceGlow 7s ease-in-out infinite alternate;
+}
+
+@keyframes clearsightAudienceGlow {
+  0% {
+    opacity: 0.6;
+    transform: translate(-53%, -50%) scale(0.92);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translate(-43%, -50%) scale(1.08);
+  }
+}
+
+/* EYEBROW */
+
+.clearsight-audience-eyebrow {
+  display: block;
+  margin-bottom: 25px;
+  color: var(--lux-gold);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 3px;
+}
+
+/* TITLE */
+
+.clearsight-audience-content h3 {
+  width: 100%;
+  margin: 0;
+  color: #fff;
+  font-family: var(--font-heading);
+  font-size: clamp(42px, 4vw, 62px);
+  font-weight: 400;
+  line-height: 1.17;
+  letter-spacing: -1.5px;
+  overflow-wrap: normal;
+}
+
+/* ACCENT LINE */
+
+.clearsight-audience-line {
+  display: block;
+  width: 85px;
+  height: 1px;
+  margin: 32px 0;
+  background: var(--lux-gold);
+  transition: width 0.5s ease;
+}
+
+.clearsight-audience-slide:hover
+.clearsight-audience-line {
+  width: 115px;
+}
+
+/* DESCRIPTION */
+
+.clearsight-audience-content p {
+  max-width: 460px;
+  margin: 0;
+  color: rgba(255,255,255,0.76);
+  font-family: var(--font-body);
+  font-size: clamp(18px, 1.5vw, 22px);
+  font-weight: 400;
+  line-height: 1.85;
+  letter-spacing: 0.1px;
+}
+
+/* SLIDE INDICATOR */
+
+.clearsight-audience-indicator {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 42px;
+  color: rgba(255,255,255,0.5);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 2px;
+}
+
+.clearsight-audience-indicator-line {
+  display: block;
+  width: 65px;
+  height: 1px;
+  background: var(--lux-gold);
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (min-width: 768px) and (max-width: 1100px) {
+
+  .clearsight-audience-heading {
+    top: 5%;
+  }
+
+  .clearsight-audience-slide {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 40px;
+    padding: 175px 2% 55px;
+  }
+
+  .clearsight-audience-image {
+    height: 350px;
+  }
+
+  .clearsight-audience-content h3 {
+    font-size: clamp(38px, 4.5vw, 52px);
+  }
+
+  .clearsight-audience-content p {
+    font-size: 17px;
+    line-height: 1.75;
+  }
+
+  .clearsight-audience-indicator {
+    margin-top: 35px;
+  }
+}
+
+/* =========================================
+   MOBILE - VERTICAL LAYOUT
+========================================= */
+
+@media (max-width: 767px) {
+
+  .clearsight-audience-section {
+    width: 100%;
+    height: auto;
+    min-height: auto;
+    padding: 80px 7% 65px;
+    overflow: hidden;
+  }
+
+  .clearsight-audience-grid {
+    background-size: 55px 55px;
+  }
+
+  .clearsight-audience-heading {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    margin-bottom: 55px;
+    padding: 0;
+    text-align: center;
+  }
+
+  .clearsight-audience-heading > span {
+    margin-bottom: 13px;
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .clearsight-audience-heading h2 {
+    font-size: clamp(28px, 7vw, 39px);
+    line-height: 1.2;
+  }
+
+  .clearsight-audience-heading p {
+    margin-top: 15px;
+    font-size: 13px;
+  }
+
+  .clearsight-audience-track {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    width: 100%;
+    height: auto;
+    transform: none !important;
+  }
+
+  .clearsight-audience-slide {
+    flex: none;
+    width: 100%;
+    height: auto;
+    min-height: auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 35px;
+
+    padding: 35px 0 45px;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+  }
+
+  .clearsight-audience-slide:first-child {
+    padding-top: 0;
+  }
+
+  .clearsight-audience-image-wrap {
+    width: 100%;
+    max-width: 100%;
+    justify-self: auto;
+  }
+
+  .clearsight-audience-image {
+    height: clamp(230px, 65vw, 340px);
+  }
+
+  .clearsight-audience-image-caption {
+    margin-top: 13px;
+    font-size: 8px;
+    letter-spacing: 1.5px;
+  }
+
+  .clearsight-audience-image-accent {
+    top: -8px;
+    right: -8px;
+    width: 45px;
+    height: 45px;
+  }
+
+  .clearsight-audience-content {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .clearsight-audience-content::before {
+    width: 320px;
+    height: 300px;
+    left: 35%;
+    filter: blur(30px);
+    opacity: 0.7;
+  }
+
+  .clearsight-audience-eyebrow {
+    margin-bottom: 18px;
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .clearsight-audience-content h3 {
+    font-size: clamp(34px, 9vw, 46px);
+    line-height: 1.15;
+    letter-spacing: -0.8px;
+  }
+
+  .clearsight-audience-line {
+    margin: 23px 0;
+    width: 60px;
+  }
+
+  .clearsight-audience-content p {
+    max-width: 100%;
+    font-size: 16px;
+    line-height: 1.75;
+  }
+
+  .clearsight-audience-indicator {
+    margin-top: 28px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+  .clearsight-audience-section {
+    padding: 70px 18px 55px;
+  }
+
+  .clearsight-audience-heading h2 {
+    font-size: 27px;
+  }
+
+  .clearsight-audience-content h3 {
+    font-size: 32px;
+  }
+
+  .clearsight-audience-content p {
+    font-size: 14px;
+  }
+
+  .clearsight-audience-image {
+    height: 220px;
+  }
+}

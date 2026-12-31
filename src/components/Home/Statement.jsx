@@ -24,19 +24,19 @@ export default function Statement() {
             start: "top 80%",
             toggleActions: "play none none reverse",
           },
-        }
+        },
       );
     },
-    { scope: sectionRef }
+    { scope: sectionRef },
   );
 
   return (
     <section className="statement-section" ref={sectionRef}>
       <div className="statement-inner">
         <h2 className="statement-heading">
-          <span>Thoughtfully</span> DESIGNING THE
+          <span>Thoughtfully</span> DESIGNED HOMES.
           <br className="statement-break" />
-          WORLD’S FINEST INTERIORS.
+          INTELLIGENTLY MANAGED JOURNEYS.
         </h2>
       </div>
     </section>

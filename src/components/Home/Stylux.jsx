@@ -176,8 +176,9 @@ export default function Stylux() {
         <span className="stylux-eyebrow">STYLUX</span>
 
         <h2>
-          Where human creativity meets <span>artificial intelligence</span>, we
-          create intelligent experiences that redefine the way the world lives.
+          Where design expertise meets <span>intelligent technology</span>,
+          Stylux brings greater clarity, precision and control to the home
+          interior journey.
         </h2>
 
         <a

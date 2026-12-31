@@ -930,3 +930,195 @@
     white-space: normal;
   }
 }
+
+
+
+/* =========================================
+   LUXÉLAN STATISTICS SECTION
+========================================= */
+
+.about-stats {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-height: 300px;
+  /* padding: 65px 7%; */
+  padding: 65px 7% 130px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: #050505;
+  color: #fff;
+}
+
+/* Background grid - same as founders */
+
+.about-stats-grid {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+
+  background-image:
+    linear-gradient(
+      rgba(255, 255, 255, 0.045) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.045) 1px,
+      transparent 1px
+    );
+
+  background-size: 82px 82px;
+  pointer-events: none;
+}
+
+/* Statistics layout */
+
+.about-stats-container {
+  position: relative;
+  width: 100%;
+  max-width: 1450px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: center;
+  column-gap: 5%;
+}
+
+/* Individual statistic */
+
+.about-stat-item {
+  width: 100%;
+  min-width: 0;
+  text-align: center;
+}
+
+/* Description */
+
+.about-stat-label {
+  min-height: 48px;
+  margin: 0 0 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: rgba(255, 255, 255, 0.58);
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* Gold divider */
+
+.about-stat-divider {
+  width: 100%;
+  max-width: 270px;
+  height: 1px;
+  margin: 0 auto 10px;
+
+  background: rgba(209, 134, 76, 0.65);
+}
+
+/* Number */
+
+.about-stat-number {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 2px;
+
+  color: #d1864c;
+  font-family: var(--font-heading);
+  font-size: clamp(55px, 6vw, 88px);
+  font-weight: 300;
+  line-height: 1.15;
+  letter-spacing: -2px;
+}
+
+.about-stat-value,
+.about-stat-suffix {
+  display: inline-block;
+}
+
+.about-stat-suffix {
+  color: #d1864c;
+  font-size: 0.85em;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 991px) {
+  .about-stats {
+    padding: 65px 5%;
+  }
+
+  .about-stats-container {
+    column-gap: 25px;
+  }
+
+  .about-stat-label {
+    font-size: 11px;
+  }
+
+  .about-stat-number {
+    font-size: clamp(48px, 7vw, 68px);
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+  .about-stats {
+    min-height: auto;
+    padding: 65px 7%;
+  }
+
+  .about-stats-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 45px;
+    column-gap: 25px;
+  }
+
+  .about-stat-label {
+    min-height: 45px;
+    font-size: 11px;
+  }
+
+  .about-stat-divider {
+    max-width: 180px;
+  }
+
+  .about-stat-number {
+    font-size: clamp(48px, 12vw, 65px);
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+  .about-stats {
+    padding: 55px 5%;
+  }
+
+  .about-stats-container {
+    column-gap: 15px;
+    row-gap: 35px;
+  }
+
+  .about-stat-label {
+    font-size: 10px;
+  }
+
+  .about-stat-number {
+    font-size: 46px;
+  }
+}

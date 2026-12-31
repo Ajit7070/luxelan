@@ -29,7 +29,7 @@ export default function OurBrands() {
       <div className="brands-heading">
         <span>OUR BRAND PARTNERS</span>
         <h2>
-          Brands that define <em>excellence.</em>
+          A world of well-chosen <em>details.</em>
         </h2>
       </div>
 
@@ -51,7 +51,7 @@ export default function OurBrands() {
       </div>
 
       <p className="brands-caption">
-        A curated collection of brands we trust and work with.
+        The finest details begin with the right partnerships.
       </p>
     </section>
   );

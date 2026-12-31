@@ -29,35 +29,37 @@ const aboutImages = [
 
 const values = [
   {
-    title: "CUSTOMER FIRST",
+    title: "INNOVATION",
     description:
-      "Understanding your needs is at the heart of every space we create.",
+      "Embracing new ideas, intelligent technology and progressive thinking to create better design experiences.",
     image:
       "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200&q=85",
   },
   {
-    title: "INTEGRITY",
-    description: "Transparent and honest in every decision and detail.",
+    title: "GROWTH",
+    description:
+      "Evolving through learning, creativity and continuous improvement, while raising the standards of our work.",
     image:
       "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&q=85",
   },
   {
-    title: "PASSION",
-    description: "A genuine passion for creating exceptional interiors.",
+    title: "MASTERY",
+    description:
+      "Pursuing excellence through expertise, precision, craftsmanship and attention to every detail.",
     image:
       "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=1200&q=85",
   },
   {
-    title: "SEAMLESS",
+    title: "FAMILY",
     description:
-      "Transparent and detail oriented, delivering a hassle-free journey.",
+      "Building meaningful relationships rooted in trust, respect, belonging and shared aspirations.",
     image:
       "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1200&q=85",
   },
   {
-    title: "BESPOKE",
+    title: "CO-OPERATION",
     description:
-      "A tailor-made experience of crafting a space that is exclusive and of exceptional quality.",
+      "Bringing people, perspectives and expertise together to turn shared visions into exceptional outcomes.",
     image:
       "https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?w=1200&q=85",
   },
@@ -98,6 +100,7 @@ export default function About() {
   const pageRef = useRef(null);
   const aboutIntroRef = useRef(null);
   const foundersRef = useRef(null);
+  const statsRef = useRef(null);
 
   const [activeValue, setActiveValue] = useState(0);
 
@@ -162,6 +165,43 @@ export default function About() {
   }, []);
 
   // =====================================
+  // STATISTICS - RUNNING COUNTERS
+  // =====================================
+
+  useEffect(() => {
+    const section = statsRef.current;
+
+    if (!section) return;
+
+    const ctx = gsap.context(() => {
+      const counters = section.querySelectorAll(".about-stat-value");
+
+      ScrollTrigger.create({
+        trigger: section,
+        start: "top 80%",
+        once: true,
+        onEnter: () => {
+          counters.forEach((element) => {
+            const target = Number(element.dataset.target);
+            const counter = { value: 0 };
+
+            gsap.to(counter, {
+              value: target,
+              duration: 2.2,
+              ease: "power2.out",
+              onUpdate: () => {
+                element.textContent = Math.round(counter.value);
+              },
+            });
+          });
+        },
+      });
+    }, section);
+
+    return () => ctx.revert();
+  }, []);
+
+  // =====================================
   // ABOUT INTRO - SUBTLE SCROLL INTERACTION
   // =====================================
 
@@ -214,7 +254,7 @@ export default function About() {
           duration: 0.9,
           ease: "power2.out",
         },
-        "-=0.25"
+        "-=0.25",
       );
 
       timeline.to(
@@ -225,7 +265,7 @@ export default function About() {
           duration: 1,
           ease: "power2.out",
         },
-        "-=0.55"
+        "-=0.55",
       );
 
       timeline.to(
@@ -235,7 +275,7 @@ export default function About() {
           duration: 1,
           ease: "none",
         },
-        "<"
+        "<",
       );
 
       const refresh = () => ScrollTrigger.refresh();
@@ -473,6 +513,74 @@ export default function About() {
       </section>
 
       {/* =================================
+    LUXÉLAN STATISTICS
+================================= */}
+
+      <section className="about-stats" ref={statsRef}>
+        <div className="about-stats-grid" />
+
+        <div className="about-stats-container">
+          <div className="about-stat-item">
+            <p className="about-stat-label">
+              Years of Design & Build
+              <br />
+              expertise in commercial spaces
+            </p>
+
+            <div className="about-stat-divider" />
+
+            <div className="about-stat-number">
+              <span className="about-stat-value" data-target="18">
+                0
+              </span>
+            </div>
+          </div>
+
+          <div className="about-stat-item">
+            <p className="about-stat-label">
+              Architects, Designers, Thinkers,
+              <br />
+              Project Managers, etc.
+            </p>
+
+            <div className="about-stat-divider" />
+
+            <div className="about-stat-number">
+              <span className="about-stat-value" data-target="130">
+                0
+              </span>
+              <span className="about-stat-suffix">+</span>
+            </div>
+          </div>
+
+          <div className="about-stat-item">
+            <p className="about-stat-label">Countries</p>
+
+            <div className="about-stat-divider" />
+
+            <div className="about-stat-number">
+              <span className="about-stat-value" data-target="4">
+                0
+              </span>
+              <span className="about-stat-suffix">+</span>
+            </div>
+          </div>
+
+          <div className="about-stat-item">
+            <p className="about-stat-label">Offices</p>
+
+            <div className="about-stat-divider" />
+
+            <div className="about-stat-number">
+              <span className="about-stat-value" data-target="7">
+                0
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* =================================
                 OUR FOUNDERS
             ================================= */}
 
@@ -536,8 +644,8 @@ export default function About() {
           </h2>
 
           <p>
-            The principles that guide every idea, every detail and every space
-            we create.
+            The principles that shape our culture, guide our decisions and
+            inspire everything we create.
           </p>
         </div>
 

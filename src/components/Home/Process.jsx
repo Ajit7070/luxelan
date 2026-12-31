@@ -31,7 +31,7 @@ export default function Process() {
               end: "bottom top",
               scrub: 1.5,
             },
-          }
+          },
         );
       });
 
@@ -49,7 +49,7 @@ export default function Process() {
               end: "bottom top",
               scrub: 1,
             },
-          }
+          },
         );
       });
 
@@ -69,12 +69,12 @@ export default function Process() {
             start: "top 75%",
             toggleActions: "play none none reverse",
           },
-        }
+        },
       );
 
       return () => mm.revert();
     },
-    { scope: sectionRef }
+    { scope: sectionRef },
   );
 
   return (
@@ -97,11 +97,12 @@ export default function Process() {
         <span className="process-eyebrow">THE LUXELAN APPROACH</span>
 
         <h2 className="process-heading">
-          Every great space begins with a <span>thoughtful process.</span>
+          Every beautiful outcome begins with a{" "}
+          <span>well-considered process.</span>
         </h2>
 
         <a href="/process" className="process-cta">
-          EXPLORE OUR PROCESS
+          Discover the Luxélan approach
           <span aria-hidden="true">↗</span>
         </a>
       </div>

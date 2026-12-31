@@ -25,6 +25,7 @@ export default function Header() {
     { title: "ABOUT", href: "/about" },
     { title: "OUR PROJECTS", href: "/projects" },
 
+    { title: "CLEAR SIGHT", href: "/clearsight" },
     { title: "HOW IT WORKS", href: "/process" },
     { title: "CONTENT HUB", href: "/blogs" },
     { title: "CAREERS", href: "/careers" },
@@ -41,7 +42,7 @@ export default function Header() {
         ease: "back.out(1.7)",
       });
     },
-    { scope: headerRef }
+    { scope: headerRef },
   );
 
   // INITIAL MENU SETUP
@@ -66,7 +67,7 @@ export default function Header() {
         autoAlpha: 0,
       });
     },
-    { scope: headerRef }
+    { scope: headerRef },
   );
 
   // MENU OPEN / CLOSE ANIMATION
@@ -104,7 +105,7 @@ export default function Header() {
               stagger: 0.1,
               ease: "power3.out",
             },
-            "-=0.35"
+            "-=0.35",
           );
       } else {
         // CLOSE MENU
@@ -134,14 +135,14 @@ export default function Header() {
               duration: 0.85,
               ease: "power4.inOut",
             },
-            "-=0.1"
+            "-=0.1",
           );
       }
     },
     {
       scope: headerRef,
       dependencies: [menuOpen],
-    }
+    },
   );
 
   // PRELOADER: DON'T WAIT FOR THE ENTIRE PAGE
@@ -157,7 +158,7 @@ export default function Header() {
         clearTimeout(fallback);
       };
     },
-    { scope: headerRef }
+    { scope: headerRef },
   );
 
   // PRELOADER: GEOMETRIC ZOOM REVEAL
@@ -183,13 +184,13 @@ export default function Header() {
           duration: 0.2,
           ease: "power2.out",
         },
-        "-=0.1"
+        "-=0.1",
       );
     },
     {
       scope: headerRef,
       dependencies: [videoReady, pageReady, preloaderVisible],
-    }
+    },
   );
 
   return (

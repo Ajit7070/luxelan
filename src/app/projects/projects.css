@@ -41,6 +41,12 @@
   line-height: 1;
 }
 
+/* .lux-portfolio-heading h2.portfolio-main-title {
+  font-size: clamp(38px, 3.5vw, 68px);
+  white-space: nowrap;
+  line-height: 1.1;
+} */
+
 .lux-portfolio-heading h2 em {
   color: #d1864c;
 }

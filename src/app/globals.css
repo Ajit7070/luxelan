@@ -1110,7 +1110,8 @@ p {
 .projects-cta h2 {
   font-family: var(--font-heading);
   font-weight: 400;
-  font-size: clamp(55px, 8vw, 105px);
+  /* font-size: clamp(55px, 8vw, 105px); */
+  font-size: clamp(55px, 6vw, 105px);
   line-height: 0.95;
   color: var(--lux-gold);
   margin-bottom: 35px;
@@ -3143,7 +3144,7 @@ p {
   margin: 0 0 20px;
   color: #25201b;
   font-family: "Quiche Sans", sans-serif;
-  font-size: clamp(32px, 4.2vw, 58px);
+  font-size: clamp(32px, 4.2vw, 56px);
   font-weight: 400;
   line-height: 1.15;
   text-transform: uppercase;

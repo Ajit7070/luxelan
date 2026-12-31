@@ -1,0 +1,686 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap');
+
+@font-face {
+    font-family: "Quiche Sans";
+    src: url("/developer-assets/fonts/QuicheSans-Regular.otf") format("opentype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+/* LUXÉLAN CUSTOMER PAGES - GLOBAL TYPOGRAPHY */
+
+/* Developer Home - Quiche Sans */
+.developer-home,
+.developer-home *,
+.developer-portfolio .developer-portfolio-btn {
+    font-family: "Quiche Sans", sans-serif !important;
+    font-weight: 400;
+}
+
+/* Developer Portfolio - Montserrat */
+.developer-portfolio {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+}
+
+/* Portfolio headings and card titles - Cormorant Garamond */
+.developer-portfolio .developer-portfolio-heading,
+.developer-portfolio .developer-portfolio-card-content h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 500;
+}
+
+/* Portfolio buttons - Montserrat */
+.developer-portfolio button {
+    font-family: "Montserrat", sans-serif;
+}
+
+
+
+body:has(main.developer-home) > header,
+body:has(main.developer-home) header,
+body:has(main.developer-home) footer {
+    display: none !important;
+}
+
+/* =====================================
+   CUSTOMER LANDING PAGE
+===================================== */
+
+
+.developer-home,
+.developer-home * {
+    box-sizing: border-box;
+}
+
+.developer-home {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+    background: url("/developer-assets/images/background.png")
+        center center / cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Quiche Sans", sans-serif;
+}
+
+.developer-home-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgb(0 0 0 / 68%);
+}
+
+.developer-home-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    padding: 40px 20px;
+    text-align: right;
+    color: #fff;
+}
+
+/* LOGO */
+
+.developer-home-logo {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 60px;
+}
+
+.developer-home-logo img {
+    width: 280px;
+    max-width: 80%;
+    object-fit: contain;
+}
+
+/* STATS */
+
+.developer-stats-wrapper {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 60px;
+}
+
+.developer-stat-box {
+    min-width: 180px;
+}
+
+.developer-stat-box h2 {
+    height: 85px;
+    font-size: 35px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-end;
+}
+
+.developer-stat-box .developer-stat-number {
+    /* font-size: 45px; */
+    font-size: 60px;
+}
+
+.developer-stat-box p {
+    height: 52px;
+    font-size: 16px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin: 0;
+    line-height: 1.6;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-end;
+}
+
+/* HEADING */
+
+.developer-main-heading {
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 1.2;
+    margin: 0;
+}
+
+/* BUTTON */
+
+.developer-view-btn {
+    display: inline-block;
+    margin-top: 40px;
+    padding: 14px 40px;
+    border: 1px solid #d1864c;
+    color: #d1864c;
+    text-decoration: none;
+    font-size: 16px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+    background: transparent;
+}
+
+.developer-view-btn:hover {
+    background: #fff;
+    color: #000;
+}
+
+/* PRELOADER */
+
+.developer-preloader {
+    position: fixed;
+    inset: 0;
+    background: #000;
+    z-index: 9999999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.developer-loader-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.developer-loader-content img {
+    width: 220px;
+    max-width: 70%;
+    object-fit: contain;
+    margin-bottom: 25px;
+}
+
+.developer-loading-line {
+    width: 220px;
+    height: 2px;
+    background: rgba(255, 255, 255, 0.2);
+    overflow: hidden;
+    position: relative;
+}
+
+.developer-loading-line span {
+    position: absolute;
+    left: -100%;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: #d1864c;
+    animation: developerLoadingLine 1.5s ease-in-out infinite;
+}
+
+@keyframes developerLoadingLine {
+    0% {
+        left: -100%;
+    }
+    100% {
+        left: 100%;
+    }
+}
+
+/* FLOATING CALL BUTTON */
+
+.developer-floating-call {
+    position: fixed;
+    left: 25px;
+    bottom: 25px;
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #d1864c;
+    color: #fff;
+    border: 1px solid #d1864c;
+    border-radius: 50%;
+    font-size: 22px;
+    text-decoration: none;
+    z-index: 999;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.35);
+    transition: all 0.3s ease;
+}
+
+.developer-floating-call:hover {
+    background: #fff;
+    color: #d1864c;
+    border-color: #fff;
+    transform: translateY(-4px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .developer-home-content {
+        padding: 40px 20px;
+    }
+
+    .developer-home-logo {
+        justify-content: flex-end;
+        margin-bottom: 40px;
+    }
+
+    .developer-home-logo img {
+        width: 140px;
+    }
+
+    .developer-stats-wrapper {
+        gap: 25px;
+        margin-bottom: 40px;
+    }
+
+    .developer-stat-box {
+        width: 45%;
+        min-width: auto;
+    }
+
+    .developer-stat-box h2 {
+        height: auto;
+        font-size: 25px;
+    }
+
+    .developer-stat-box p {
+        height: auto;
+        font-size: 13px;
+    }
+
+    .developer-main-heading {
+        font-size: 25px;
+    }
+
+    .developer-view-btn {
+        padding: 12px 30px;
+        font-size: 14px;
+    }
+
+    .developer-floating-call {
+        left: 18px;
+        bottom: 18px;
+        width: 52px;
+        height: 52px;
+        font-size: 20px;
+    }
+}
+
+
+
+
+
+
+/* =========================================
+   CUSTOMER PORTFOLIO PAGE
+========================================= */
+
+/* Hide the main website header and footer
+   only on the developer portfolio page */
+
+body:has(.developer-portfolio) header,
+body:has(.developer-portfolio) footer {
+    display: none !important;
+}
+
+.developer-portfolio {
+    min-height: 100vh;
+    background: #090909;
+    color: #fff;
+    font-family: "Quiche Sans", sans-serif;
+}
+
+/* TOP HEADER */
+
+.developer-portfolio-header {
+    width: 100%;
+    height: 67px;
+    padding: 12px 38px;
+    background: #000;
+    display: flex;
+    align-items: center;
+}
+
+.developer-portfolio-header img {
+    width: 170px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* MAIN SECTION */
+
+.developer-portfolio-section {
+    width: 100%;
+    padding: 26px 3.2% 80px;
+}
+
+/* TABS */
+
+.developer-portfolio-tabs {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 34px;
+}
+
+.developer-portfolio-tabs button {
+    min-width: 170px;
+    padding: 18px 48px;
+    border: none;
+    border-radius: 0;
+    background: #141414;
+    color: #d4a06a;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.35s ease;
+}
+
+.developer-portfolio-tabs button:hover {
+    background: #1c1c1c;
+}
+
+.developer-portfolio-tabs button.active {
+    background: #d4a06a;
+    color: #fff;
+}
+
+/* SECTION HEADING */
+
+.developer-portfolio-heading {
+    margin: 0 0 20px;
+    text-align: center;
+    font-family: inherit;
+    font-size: 54px;
+    font-weight: 500;
+    line-height: 1.1;
+    color: #fff;
+}
+
+.walkthrough-heading {
+    margin-top: 38px;
+}
+
+/* GRID */
+
+.developer-portfolio-grid {
+    display: grid;
+    gap: 18px;
+}
+
+.developer-portfolio-grid.two-column {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.developer-portfolio-grid.three-column {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* PORTFOLIO CARDS */
+
+.developer-portfolio-card {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 520px;
+    overflow: hidden;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    background: #111;
+    color: #fff;
+    text-align: left;
+    cursor: pointer;
+    transition: transform 0.45s ease;
+}
+
+.developer-portfolio-card img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s ease;
+}
+
+/* IMAGE ZOOM */
+.developer-portfolio-card:hover img {
+    transform: scale(1.08);
+}
+
+/* DARK OVERLAY */
+.developer-portfolio-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.96),
+        rgba(0, 0, 0, 0.45),
+        rgba(0, 0, 0, 0.12)
+    );
+    pointer-events: none;
+}
+
+/* INNER GOLD BORDER */
+.developer-portfolio-card::after {
+    content: "";
+    position: absolute;
+    inset: 20px;
+    z-index: 3;
+    border: 1px solid rgba(212, 160, 106, 0.5);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+}
+
+.developer-portfolio-card:hover::after {
+    opacity: 1;
+}
+
+/* CARD LIFT */
+.developer-portfolio-card:hover {
+    transform: translateY(-8px);
+}
+
+/* CARD CONTENT */
+.developer-portfolio-card-content {
+    position: absolute;
+    left: 45px;
+    bottom: 45px;
+    z-index: 5;
+    max-width: 85%;
+    pointer-events: none;
+}
+
+.developer-portfolio-card-content h3 {
+    margin: 15px 0;
+    color: #fff;
+    font-family: inherit;
+    font-size: 54px;
+    font-weight: 500;
+    line-height: 1.1;
+}
+
+
+/* BUTTON */
+
+.developer-portfolio-btn {
+    display: inline-block;
+    padding: 10px 25px;
+    border: 1px solid #d4a06a;
+    color: #d4a06a;
+    background: transparent;
+    font-family: inherit;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    pointer-events: auto;
+    transition: 0.35s ease;
+}
+
+.developer-portfolio-btn span {
+    margin-left: 8px;
+}
+
+.developer-portfolio-btn:hover {
+    background: #d4a06a;
+    color: #fff;
+}
+
+/* VIDEO PLAY BUTTON */
+
+.developer-play-btn {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    z-index: 5;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 2px solid #d4a06a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: 34px;
+    padding-left: 3px;
+    transform: translate(-50%, -50%);
+    transition: 0.35s ease;
+    backdrop-filter: blur(4px);
+}
+
+.developer-video-card:hover .developer-play-btn {
+    background: #d4a06a;
+    transform: translate(-50%, -50%) scale(1.1);
+}
+
+/* GRID SPACING */
+.developer-portfolio-grid {
+    gap: 24px;
+}
+
+/* VIDEO MODAL */
+
+.developer-video-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 999999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    background: rgba(0, 0, 0, 0.92);
+}
+
+.developer-video-modal-content {
+    position: relative;
+    width: 100%;
+    max-width: 1100px;
+    aspect-ratio: 16 / 9;
+    background: #000;
+}
+
+.developer-video-modal-content iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.developer-video-close {
+    position: absolute;
+    top: -42px;
+    right: 0;
+    border: none;
+    background: transparent;
+    color: #fff;
+    font-size: 35px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+    .developer-portfolio-card {
+        height: 480px;
+    }
+
+    .developer-portfolio-card-content h3 {
+        font-size: 42px;
+    }
+
+    .developer-portfolio-grid.three-column {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 767px) {
+    .developer-portfolio-header {
+        height: 60px;
+        padding: 10px 20px;
+    }
+
+    .developer-portfolio-header img {
+        width: 120px;
+    }
+
+    .developer-portfolio-section {
+        padding: 25px 15px 55px;
+    }
+
+    .developer-portfolio-tabs {
+        margin-bottom: 30px;
+    }
+
+    .developer-portfolio-tabs button {
+        min-width: 0;
+        flex: 1;
+        padding: 13px 10px;
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .developer-portfolio-heading {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+
+    .developer-portfolio-grid.two-column,
+    .developer-portfolio-grid.three-column {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .developer-portfolio-card {
+        height: 420px;
+    }
+
+    .developer-portfolio-card-content {
+        left: 30px;
+        bottom: 30px;
+    }
+
+    .developer-portfolio-card-content h3 {
+        font-size: 34px;
+    }
+
+    .developer-portfolio-card::after {
+        inset: 18px;
+    }
+
+    .walkthrough-heading {
+        margin-top: 32px;
+    }
+
+    .developer-play-btn {
+        width: 60px;
+        height: 60px;
+    }
+
+    .developer-video-modal {
+        padding: 15px;
+    }
+}

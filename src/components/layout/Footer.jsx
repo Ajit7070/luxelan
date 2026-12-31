@@ -5,6 +5,7 @@ const quickLinks = [
   { label: "Home", href: "/" },
   { label: "About Us", href: "/about" },
   { label: "Our Projects", href: "/projects" },
+  { label: "Clear Sight", href: "/clearsight" },
   { label: "The Luxelan Life", href: "/luxelan-life" },
   { label: "Contact", href: "/contact" },
 ];
