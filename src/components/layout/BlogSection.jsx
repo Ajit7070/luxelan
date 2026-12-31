@@ -14,8 +14,7 @@ const featured = {
     "Explore the beauty of intentional spaces, thoughtful details and timeless materials. Discover how simplicity can transform the way we experience our homes.",
   date: "November 15, 2026",
   slug: "the-art-of-minimalist-living",
-  image:
-    "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1800&q=90",
+  image: "/assets/images/blogs/project-05.jpg",
 };
 
 export default function BlogSection() {
