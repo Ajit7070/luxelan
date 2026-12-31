@@ -8,7 +8,7 @@ const blogPosts = [
       "Exploring how deliberate emptiness in a room can create a sense of profound calm and unexpected richness.",
     slug: "the-art-of-restraint",
     image:
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=90",
+      "/assets/images/blogs/interior1.jpg",
     intro:
       "A thoughtfully designed space is more than just an arrangement of materials and furniture. It is an experience shaped by light, proportion, texture and the way people interact with their surroundings.",
 
@@ -21,7 +21,7 @@ const blogPosts = [
           "One client told us, “I want my home to feel like a warm hug the moment I step inside.” That single sentence inspired everything from the cozy fireplace nook to the earthy color palette that now defines her space.",
         ],
         image:
-          "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
+          "/assets/images/blogs/interior3.jpg",
         imageAlt: "Contemporary luxury interior",
       },
 
@@ -44,7 +44,7 @@ const blogPosts = [
           "That’s why our designs feature custom furniture, handwoven rugs, and personalized art installations. All of these are created in collaboration with master artisans, both local and international.",
           "For a client who loved to travel, we commissioned a bespoke dining table made from reclaimed wood sourced from three different countries she had visited.",
         ],
-        image: "https://www.luxelan.in/img/craftmanship.jpg",
+        image: "/assets/images/blogs/interior4.jpg",
         imageAlt: "Bespoke luxury craftsmanship",
       },
 
@@ -100,7 +100,7 @@ const blogPosts = [
       "Why we choose materials that carry the marks of time, and how natural variation becomes a design feature.",
     slug: "natural-stone",
     image:
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=90",
+      "/assets/images/blogs/materials1.jpg",
     intro:
       "A thoughtfully designed space is more than just an arrangement of materials and furniture. It is an experience shaped by light, proportion, texture and the way people interact with their surroundings.",
 
@@ -112,7 +112,7 @@ const blogPosts = [
           "From material selection to the smallest finishing detail, every decision contributes to the overall experience of the space.",
         ],
         image:
-          "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
+          "/assets/images/blogs/materials3.jpg",
         imageAlt: "Contemporary luxury interior",
       },
       {
@@ -129,7 +129,7 @@ const blogPosts = [
           "With a considered approach, every space can become an expression of its own identity.",
         ],
         image:
-          "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85",
+          "/assets/images/blogs/materials4.jpg",
         imageAlt: "Elegant contemporary living space",
       },
     ],
@@ -143,7 +143,7 @@ const blogPosts = [
       "How the interplay of natural light and shadow transforms static architecture into living, breathing space.",
     slug: "light-as-material",
     image:
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=90",
+      "/assets/images/blogs/architecture1.jpg",
     intro:
       "A thoughtfully designed space is more than just an arrangement of materials and furniture. It is an experience shaped by light, proportion, texture and the way people interact with their surroundings.",
 
@@ -155,7 +155,7 @@ const blogPosts = [
           "From material selection to the smallest finishing detail, every decision contributes to the overall experience of the space.",
         ],
         image:
-          "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
+          "/assets/images/blogs/architecture3.jpg",
         imageAlt: "Contemporary luxury interior",
       },
       {
@@ -172,7 +172,7 @@ const blogPosts = [
           "With a considered approach, every space can become an expression of its own identity.",
         ],
         image:
-          "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85",
+          "/assets/images/blogs/architecture4.jpg",
         imageAlt: "Elegant contemporary living space",
       },
     ],
@@ -186,7 +186,7 @@ const blogPosts = [
       "Discover how carefully considered details create spaces that feel personal, meaningful and timeless.",
     slug: "thoughtful-living-spaces",
     image:
-      "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=90",
+      "/assets/images/blogs/interior2.jpg",
     intro:
       "A thoughtfully designed space is more than just an arrangement of materials and furniture. It is an experience shaped by light, proportion, texture and the way people interact with their surroundings.",
 
@@ -198,7 +198,7 @@ const blogPosts = [
           "From material selection to the smallest finishing detail, every decision contributes to the overall experience of the space.",
         ],
         image:
-          "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
+          "/assets/images/blogs/interior5.jpg",
         imageAlt: "Contemporary luxury interior",
       },
       {
@@ -215,7 +215,7 @@ const blogPosts = [
           "With a considered approach, every space can become an expression of its own identity.",
         ],
         image:
-          "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85",
+          "/assets/images/blogs/interior6.jpg",
         imageAlt: "Elegant contemporary living space",
       },
     ],
@@ -229,7 +229,7 @@ const blogPosts = [
       "From natural wood to tactile fabrics, explore the textures that add depth and character to interiors.",
     slug: "textures-that-bring-life",
     image:
-      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1000&q=90",
+      "/assets/images/blogs/materials2.jpg",
     intro:
       "A thoughtfully designed space is more than just an arrangement of materials and furniture. It is an experience shaped by light, proportion, texture and the way people interact with their surroundings.",
 
@@ -241,7 +241,7 @@ const blogPosts = [
           "From material selection to the smallest finishing detail, every decision contributes to the overall experience of the space.",
         ],
         image:
-          "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
+          "/assets/images/blogs/materials5.jpg",
         imageAlt: "Contemporary luxury interior",
       },
       {
@@ -258,7 +258,7 @@ const blogPosts = [
           "With a considered approach, every space can become an expression of its own identity.",
         ],
         image:
-          "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85",
+          "/assets/images/blogs/materials6.jpg",
         imageAlt: "Elegant contemporary living space",
       },
     ],
@@ -272,7 +272,7 @@ const blogPosts = [
       "Finding harmony between organic forms, natural materials and contemporary architecture.",
     slug: "nature-and-design",
     image:
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1000&q=90",
+      "/assets/images/blogs/architecture2.jpg",
     intro:
       "A thoughtfully designed space is more than just an arrangement of materials and furniture. It is an experience shaped by light, proportion, texture and the way people interact with their surroundings.",
 
@@ -284,7 +284,7 @@ const blogPosts = [
           "From material selection to the smallest finishing detail, every decision contributes to the overall experience of the space.",
         ],
         image:
-          "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
+          "/assets/images/blogs/architecture5.jpg",
         imageAlt: "Contemporary luxury interior",
       },
       {
@@ -301,7 +301,7 @@ const blogPosts = [
           "With a considered approach, every space can become an expression of its own identity.",
         ],
         image:
-          "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85",
+          "/assets/images/blogs/architecture6.jpg",
         imageAlt: "Elegant contemporary living space",
       },
     ],
