@@ -36,7 +36,7 @@ const clearSightAudiences = [
     eyebrow: "FOR YOUR FUTURE HOME",
     description:
       "See the possibilities within your future home and make more informed design decisions before booking or possession.",
-    image: "/assets/images/clearsight/home-buyers.jpeg",
+    image: "/assets/images/clearsight/home-buyers.jpg",
     imageAlt: "Luxury apartment interior with a panoramic city view",
     caption: "SEE BEYOND THE FLOOR PLAN",
   },
@@ -342,13 +342,13 @@ export default function ClearSight() {
           playsInline
           preload="auto"
         >
-          <source src="/assets/videos/luxelan-video.mp4" type="video/mp4" />
+          <source src="/assets/videos/Comp-3.mp4" type="video/mp4" />
         </video>
 
         <div className="clearsight-hero-overlay" />
 
         <div className="clearsight-hero-content">
-          <h1>
+          {/* <h1>
             ClearSight
             <br />
             by Luxélan
@@ -356,7 +356,7 @@ export default function ClearSight() {
 
           <a href="#clearsight-content" className="process-banner-link">
             DISCOVER CLEAR SIGHT <span>↓</span>
-          </a>
+          </a> */}
         </div>
       </section>
 

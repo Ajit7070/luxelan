@@ -12,13 +12,11 @@ gsap.registerPlugin(ScrollTrigger);
 
 const aboutImages = [
   {
-    image:
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200&q=85",
+    image: "/assets/images/about/img1.jpg",
     alt: "Interior design and craftsmanship",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&q=85",
+    image: "/assets/images/about/img2.jpg",
     alt: "Luxury interior innovation",
   },
 ];
@@ -32,36 +30,31 @@ const values = [
     title: "INNOVATION",
     description:
       "Embracing new ideas, intelligent technology and progressive thinking to create better design experiences.",
-    image:
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200&q=85",
+    image: "/assets/images/about/img3.jpg",
   },
   {
     title: "GROWTH",
     description:
       "Evolving through learning, creativity and continuous improvement, while raising the standards of our work.",
-    image:
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&q=85",
+    image: "/assets/images/about/img4.jpg",
   },
   {
     title: "MASTERY",
     description:
       "Pursuing excellence through expertise, precision, craftsmanship and attention to every detail.",
-    image:
-      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=1200&q=85",
+    image: "/assets/images/about/img5.jpg",
   },
   {
     title: "FAMILY",
     description:
       "Building meaningful relationships rooted in trust, respect, belonging and shared aspirations.",
-    image:
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1200&q=85",
+    image: "/assets/images/about/img6.jpg",
   },
   {
     title: "CO-OPERATION",
     description:
       "Bringing people, perspectives and expertise together to turn shared visions into exceptional outcomes.",
-    image:
-      "https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?w=1200&q=85",
+    image: "/assets/images/about/img7.jpg",
   },
 ];
 

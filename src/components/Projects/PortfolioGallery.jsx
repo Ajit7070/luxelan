@@ -1,22 +1,14 @@
 "use client";
 
 const images = {
-  living:
-    "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900&q=85",
-  kitchen:
-    "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900&q=85",
-  bedroom:
-    "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=900&q=85",
-  bathroom:
-    "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=900&q=85",
-  dining:
-    "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=900&q=85",
-  detail:
-    "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=900&q=85",
-  interior:
-    "https://images.unsplash.com/photo-1600210491369-e753d80a41f3?w=900&q=85",
-  architecture:
-    "https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=900&q=85",
+  living: "/assets/images/projects/img1.JPG",
+  kitchen: "/assets/images/projects/kitchen.jpg",
+  bedroom: "/assets/images/projects/img2.jpg",
+  bathroom: "/assets/images/projects/bathroom.jpg",
+  dining: "/assets/images/projects/dining.jpg",
+  detail: "/assets/images/projects/img7.JPG",
+  interior: "/assets/images/projects/project-05.jpg",
+  architecture: "/assets/images/projects/img8.jpg",
 };
 
 const galleryItems = [
